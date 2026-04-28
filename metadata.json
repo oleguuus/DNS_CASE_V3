@@ -1,0 +1,6 @@
+{
+  "name": "JBI Load Optimizer",
+  "description": "Automated calculation and visualization of reinforced concrete product loading for semi-trailers with weight and center-of-gravity balancing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
